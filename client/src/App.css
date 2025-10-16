@@ -1,0 +1,66 @@
+/* Base styles */
+.App {
+  text-align: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+/* Animation only if user hasn't asked for reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(12px + 1.5vmin);
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* Link color */
+.App-link {
+  color: #61dafb;
+}
+
+/* Logo spin animation */
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Card styling: Responsive */
+.card {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+  margin: 10px auto;
+  background-color: #ffffff10; /* semi-transparent card look */
+  border-radius: 16px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+}
+
+/* Optional: Make text scale better on mobile */
+@media (max-width: 400px) {
+  .App-header {
+    font-size: 16px;
+  }
+}
