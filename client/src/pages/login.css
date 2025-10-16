@@ -1,0 +1,141 @@
+.login-page {
+    background-color: #f0f8ff;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    max-width:100%;
+     
+      
+    
+  }
+  
+  .navbar-custom {
+    background-color: #e6f0ff;
+    padding: 10px 0;
+    margin-bottom: 5px;
+    text-align: center;
+  }
+  
+  .scroll-text {
+    font-size: 30px;
+    font-weight: bold;
+    color: #081230;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: scroll-left 15s linear infinite;
+  }
+  
+ 
+  /* Marquee-like animation */
+  @keyframes scroll-left {
+    0% {
+      transform: translateX(100%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+  
+  .login-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+
+  .login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+  }
+  
+  .login-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 15px;
+  }
+  
+  .card {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+  }
+  
+  .btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+  }
+  
+  .btn-primary:hover {
+    background-color: #0069d9;
+    border-color: #0062cc;
+  }
+  
+  .btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+  }
+  
+  .btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+  }
+  
+  .btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+  }
+  
+  .btn-secondary:hover {
+    background-color: #5a6268;
+    border-color: #545b62;
+  }
+  
+  .btn-link {
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  .btn-link:hover {
+    text-decoration: underline;
+  }
+  
+  .text-info {
+    color: #17a2b8;
+  }
+  
+  .text-danger {
+    color: #dc3545;
+  }
+  @media (max-width: 576px) {
+    .login-container {
+      width: 100%;
+      padding: 1rem;
+    }
+  
+    .card {
+      width: 100% !important;
+      padding: 1.2rem;
+    }
+  
+    .btn {
+      font-size: 1rem;
+      padding: 0.6rem 1.2rem;
+    }
+  
+    .form-control {
+      font-size: 1rem;
+    }
+  
+    .scroll-text {
+      font-size: 0.9rem;
+    }
+  }
+  
